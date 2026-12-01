@@ -145,6 +145,42 @@ include "header.inc";
         </p>
       </section>
 
+      <section id="credits" aria-labelledby="credits-heading">
+        <h2 id="credits-heading">Sources and GenAI acknowledgement</h2>
+        <h3>Sources</h3>
+        <ul>
+          <li>Company background and job content: adapted from Apple Inc. and Apple (Australia),
+            <a href="https://www.apple.com/au/">https://www.apple.com/au/</a>. The roles are fictional and written for this unit.</li>
+          <li>Logo glyph: adapted from Devicon apple-original, <a href="https://devicon.dev/">https://devicon.dev/</a> (MIT licence).
+            The Apple name and logo are trademarks of Apple Inc. and are used here for education only.</li>
+          <li>Acknowledgement of Country: wording follows the Swinburne COS10026 Canvas page; the Traditional Custodians are named
+            using the City of Sydney, <a href="https://www.cityofsydney.nsw.gov.au/">https://www.cityofsydney.nsw.gov.au/</a>.</li>
+          <li>Home page illustration: original artwork made with AI assistance. The group photo combines our own photographs.</li>
+          <li>PHP and MySQL techniques: COS10026 lecture and lab materials, and the PHP manual,
+            <a href="https://www.php.net/manual/en/">https://www.php.net/manual/en/</a>.</li>
+        </ul>
+        <h3>GenAI acknowledgement</h3>
+        <p>
+          We used two GenAI tools to support Part 1 and Part 2. In Part 2 they helped us review the PHP and SQL code against
+          the brief, find and fix bugs, test the pages and the database, check the HTML and CSS with the W3C validators,
+          package the submission and draft our presentation notes.
+        </p>
+        <ul>
+          <li>Tool and model: Claude Code with Claude Opus 5.5 (Anthropic)</li>
+          <li>Tool and model: Codex with GPT-6.2 Astra (OpenAI)</li>
+        </ul>
+        <p>Prompts used in Part 2 (translated from Vietnamese):</p>
+        <ol>
+          <li>"Check whether our group is still missing anything for the Applied Web Project Part 2 brief."</li>
+          <li>"Check our CSS files with the W3C CSS validator."</li>
+          <li>"Check every rubric criterion again and tell us whether we meet the highest band."</li>
+        </ol>
+        <p>
+          Every member read, tested and adapted the AI output before it was used, and each member can explain the code
+          in their own part.
+        </p>
+      </section>
+
     </div>
   </main>
 
